@@ -1,1 +1,1 @@
-Welcome to the BRMenu wiki!
+Welcome to the MenuKit wiki!
